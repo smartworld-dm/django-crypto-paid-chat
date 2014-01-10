@@ -5,3 +5,5 @@ settings_local.py
 django_cryptocoin/*
 .idea/*
 chat.sqlite
+config.bat
+node_modules
